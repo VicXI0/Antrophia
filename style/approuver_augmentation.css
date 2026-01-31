@@ -1,0 +1,221 @@
+/* Variables CSS pour une maintenance facile */
+:root {
+    --primary-color: #3498db;
+    --secondary-color: #2ecc71;
+    --danger-color: #e74c3c;
+    --warning-color: #f39c12;
+    --light-color: #f8f9fa;
+    --dark-color: #2c3e50;
+    --border-radius: 8px;
+    --box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+    --spacing-unit: 1rem;
+}
+
+/* Réinitialisation des styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Styles de base */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-color);
+    color: var(--dark-color);
+    padding: var(--spacing-unit);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Titre principal */
+h1 {
+    font-size: 2rem;
+    color: var(--dark-color);
+    margin: calc(var(--spacing-unit) * 2) 0 calc(var(--spacing-unit) * 3);
+    text-align: center;
+    position: relative;
+}
+
+h1::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    border-radius: 3px;
+}
+
+/* Messages d'état */
+.message {
+    padding: calc(var(--spacing-unit) * 1.5);
+    margin: var(--spacing-unit) 0;
+    border-radius: var(--border-radius);
+    text-align: center;
+    width: 80%;
+    max-width: 800px;
+    animation: fadeIn 0.5s ease-out;
+}
+
+.success {
+    background-color: rgba(46, 204, 113, 0.2);
+    border: 1px solid var(--secondary-color);
+    color: var(--secondary-color);
+}
+
+.error {
+    background-color: rgba(231, 76, 60, 0.2);
+    border: 1px solid var(--danger-color);
+    color: var(--danger-color);
+}
+
+/* Tableau des demandes */
+table {
+    width: 95%;
+    max-width: 1200px;
+    border-collapse: separate;
+    border-spacing: 0;
+    margin-bottom: calc(var(--spacing-unit) * 3);
+    box-shadow: var(--box-shadow);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    background: white;
+    animation: fadeIn 0.5s ease-out;
+}
+
+thead {
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    color: white;
+}
+
+th {
+    padding: calc(var(--spacing-unit) * 1.5);
+    text-align: left;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+th:first-child {
+    border-top-left-radius: var(--border-radius);
+}
+
+th:last-child {
+    border-top-right-radius: var(--border-radius);
+}
+
+tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--light-color);
+}
+
+tbody tr:hover {
+    background-color: rgba(46, 204, 113, 0.1);
+}
+
+td {
+    padding: calc(var(--spacing-unit) * 1.2);
+    border-bottom: 1px solid #e0e0e0;
+    font-size: 0.95rem;
+}
+
+/* Formulaires et boutons */
+form {
+    display: inline;
+}
+
+button {
+    padding: calc(var(--spacing-unit) * 0.8) calc(var(--spacing-unit) * 1.2);
+    margin: 0 calc(var(--spacing-unit) * 0.3);
+    border: none;
+    border-radius: var(--border-radius);
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+button[type="submit"] {
+    background-color: var(--secondary-color);
+    color: white;
+}
+
+button[type="submit"]:hover {
+    background-color: #27ae60;
+    transform: translateY(-2px);
+}
+
+button[type="submit"][name="action"][value="rejeter"] {
+    background-color: var(--danger-color);
+}
+
+button[type="submit"][name="action"][value="rejeter"]:hover {
+    background-color: #c0392b;
+}
+
+/* Bouton de retour */
+.retour {
+    margin-top: calc(var(--spacing-unit) * 2);
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.retour button {
+    padding: calc(var(--spacing-unit) * 1) calc(var(--spacing-unit) * 2);
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: 500;
+    transition: var(--transition);
+    box-shadow: var(--box-shadow);
+    border: none;
+    cursor: pointer;
+}
+
+.retour button:hover {
+    background-color: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    table {
+        width: 100%;
+        overflow-x: auto;
+        display: block;
+    }
+
+    th, td {
+        padding: calc(var(--spacing-unit) * 0.8);
+        font-size: 0.8rem;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Styles pour le corps de la page */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    color: #fff;
+}
+
+/* Conteneur principal */
+.container {
+    display: flex;
+    width: 80%;
+    max-width: 1000px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    position: relative; /* Ajouté pour le fallback */
+}
+
+/* Fallback pour les navigateurs qui ne supportent pas backdrop-filter */
+.container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: inherit; /* Hérite du background du parent */
+    filter: blur(10px); /* Applique le flou */
+    z-index: -1; /* Place la couche en arrière-plan */
+}
+
+/* Partie gauche du conteneur */
+.left {
+    flex: 1;
+    background: url('../style/img/entreprise_1613207802.jpg') no-repeat center center/cover;
+    position: relative;
+}
+
+.left::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+/* Partie droite du conteneur */
+.right {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative; /* Ajouté pour s'assurer que le contenu est au-dessus du fallback */
+}
+
+
+/* Titre de la page */
+h1 {
+    margin-bottom: 20px;
+    font-size: 2.5rem;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+h1 i {
+    margin-right: 10px;
+}
+
+/* Message d'erreur */
+p {
+    color: #ff6b6b;
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Formulaire de connexion */
+form {
+    width: 100%;
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Étiquettes des champs */
+label {
+    margin-bottom: 5px;
+    font-size: 1rem;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Champs de saisie */
+input {
+    margin-bottom: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 1rem;
+    animation: fadeIn 1s ease-in-out;
+}
+
+input:focus {
+    outline: none;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Boutons */
+button {
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #2575fc;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    margin-top: 10px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+button:hover {
+    background: #1e63d7;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

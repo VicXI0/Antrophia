@@ -1,0 +1,194 @@
+/* Réinitialisation des styles par défaut */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Styles pour le corps de la page */
+body {
+    background: linear-gradient(135deg, #6a11cb, #b0b5be); /* Arrière-plan avec dégradé */
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Conteneur principal du tableau de bord */
+.dashboard-container {
+    width: 90%;
+    max-width: 1200px;
+    background: rgba(255, 255, 255, 0.1); /* Fond semi-transparent */
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    overflow: hidden;
+}
+
+/* Titre principal */
+h1 {
+    font-size: 2rem;
+    color: #fff;
+    margin-bottom: 20px;
+    text-align: center;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+/* Contenu du tableau de bord */
+.dashboard-content {
+    display: flex;
+    gap: 30px;
+}
+
+/* Colonne principale des actions */
+.dashboard-actions {
+    flex: 2;
+}
+
+/* Titre des sections */
+h2 {
+    font-size: 1.5rem;
+    color: #fff;
+    margin-bottom: 20px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+/* Cartes d'action */
+.card {
+    background: rgba(255, 255, 255, 0.2); /* Fond semi-transparent */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.card a {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.card a:hover {
+    color: #c71391;
+}
+
+/* Lien de déconnexion */
+.logout {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.logout a {
+    color: #e74c3c;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logout a:hover {
+    text-decoration: underline;
+}
+
+/* Colonne des notifications */
+.notifications-sidebar {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.1); /* Fond semi-transparent */
+    border-left: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+}
+
+.notifications-sidebar h3 {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+.notifications-sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.notifications-sidebar li {
+    background: rgba(255, 255, 255, 0.2); /* Fond semi-transparent */
+    margin-bottom: 10px;
+    padding: 15px;
+    border-radius: 6px;
+    position: relative;
+}
+
+.notifications-sidebar li.non-lu {
+    background: rgba(255, 205, 86, 0.2); /* Jaune clair pour les notifications non lues */
+}
+
+.notifications-sidebar li.lu {
+    background: rgba(76, 175, 80, 0.2); /* Vert clair pour les notifications lues */
+}
+
+.notifications-sidebar li small {
+    font-size: 0.8rem;
+    color: #ccc;
+    display: block;
+    margin-top: 5px;
+}
+
+/* Boutons */
+button {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button.btn-primary {
+    background-color: #246ab6; /* Bleu pour les boutons principaux */
+}
+
+button.btn-primary:hover {
+    background-color: #0056b3;
+}
+
+button.btn-secondary {
+    background-color: #6c757d; /* Gris pour les boutons secondaires */
+}
+
+button.btn-secondary:hover {
+    background-color: #5a6268;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

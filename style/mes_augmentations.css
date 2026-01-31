@@ -1,0 +1,37 @@
+body {
+    font-family: 'Verdana', sans-serif;
+    background-color: #fff0f5;
+    margin: 0;
+    padding: 20px;
+}
+
+h2 {
+    color: #cc3366;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+li {
+    background: #ffffff;
+    margin: 10px auto;
+    padding: 15px 20px;
+    border-radius: 8px;
+    width: 60%;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+a {
+    color: #cc0033;
+    font-weight: bold;
+    margin-left: 15px;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
