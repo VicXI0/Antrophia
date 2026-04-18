@@ -18,7 +18,7 @@ en première année de BTS SIO dans le cadre d'un projet libre.
 PHP / Tailwind CSS / HTML5 / SQL
 
 ## Démo en ligne
-👉 [Accéder à l'application](https://ton-lien-ici.com)
+👉 [Accéder à l'application](https://antrophia.infinityfreeapp.com/?i=1)
 
 ## Contexte
 Projet scolaire — BTS SIO option SLAM, 2025  
